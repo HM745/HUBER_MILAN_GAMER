@@ -1,0 +1,10 @@
+* {
+    box-sizing: border-box;
+}
+nav ul {
+    display:grid;
+    grid-template-columns: 100px 100px 100px ;
+}
+nav li {
+    list-style-type: none;
+}
