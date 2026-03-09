@@ -30,6 +30,8 @@ header {
 }
 a {
     text-decoration: none;
+    color: rgb(247, 245, 243);
+    font-weight: bold;
 }
 aside {
     grid-area: as;
@@ -39,9 +41,9 @@ aside img{
 }
 nav {
 grid-area: n;
-border:3px solid lightblue ;
-background-color: gray;
-padding: 3px;
+border-bottom:3px solid lightblue ;
+background-color: rgb(68, 67, 67);
+padding: 0px;
 }
 article {
     grid-area: ar;
@@ -53,8 +55,25 @@ footer {
 }
 nav ul {
     display:grid;
-    grid-template-columns: 72px 100px 100px ;
+    grid-template-columns: 80px 110px 100px ;
+    margin: 0px;
+    padding: 0px;
 }
 nav li {
     list-style-type: none;
+    padding: 19px;
+}
+nav a {
+    color: rgb(247, 245, 243);
+}
+nav li:first-child {
+    background-color: orange;
+    border-right: solid 2px lightblue;
+    margin: auto;
+}
+nav li:nth-child(2) {
+    border-right: solid 2px lightblue;
+}
+nav li:last-child {
+    border-right: solid 2px lightblue;
 }
