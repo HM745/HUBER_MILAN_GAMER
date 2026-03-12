@@ -1,79 +1,94 @@
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 p {
-font-family: arial, Verdana, Geneva, Tahoma, sans-serif;
-font-size: 10pt;
-margin: 0px;
-padding: 0px;
+  font-family: arial, Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 10pt;
+  margin: 0px;
+  padding: 0px;
 }
 body {
-    background-image: url(kepek/black.png);
+  background-image: url(kepek/black.png);
 }
 main {
-    display: grid;
-    width: 80%;
-    max-width: 850px;
-    margin: auto;
-    background-color: rgb(250, 250, 244);
-    grid-template-columns: 3fr 200px;
-    grid-template-areas: "h h"
+  display: grid;
+  width: 80%;
+  max-width: 850px;
+  margin: auto;
+  background-color: rgb(250, 250, 244);
+  grid-template-columns: 3fr 200px;
+  grid-template-areas:
+    "h h"
     "n n"
     "ar as"
     "f f";
-    
 }
 header {
-    grid-area: h;
-    height: 300px;
-    background-size: cover;
+  grid-area: h;
+  height: 300px;
+  background-size: cover;
 }
 a {
-    text-decoration: none;
-    color: rgb(247, 245, 243);
-    font-weight: bold;
+  text-decoration: none;
+  color: rgb(247, 245, 243);
+  font-weight: bold;
 }
 aside {
-    grid-area: as;
+  grid-area: as;
 }
-aside img{
-    width: 200px;  
+aside img {
+  width: 200px;
 }
 nav {
-grid-area: n;
-border-bottom:3px solid lightblue ;
-background-color: rgb(68, 67, 67);
-padding: 0px;
+  grid-area: n;
+  border-bottom: 3px solid lightblue;
+  background-color: rgb(68, 67, 67);
+  padding: 0px;
 }
 article {
-    grid-area: ar;
+  grid-area: ar;
 }
 footer {
-    grid-area: f;
-    text-align: center;
-    background-color: rgb(168, 226, 8);
+  grid-area: f;
+  text-align: center;
+  background-color: rgb(168, 226, 8);
 }
 nav ul {
-    display:grid;
-    grid-template-columns: 80px 110px 100px ;
-    margin: 0px;
-    padding: 0px;
+  display: grid;
+  grid-template-columns: 80px 110px 100px;
+  margin: 0px;
+  padding: 0px;
 }
 nav li {
-    list-style-type: none;
-    padding: 19px;
+  list-style-type: none;
+  padding: 19px;
 }
 nav a {
-    color: rgb(247, 245, 243);
+  color: rgb(247, 245, 243);
 }
 nav li:first-child {
-    background-color: orange;
-    border-right: solid 2px lightblue;
-    margin: auto;
+  background-color: orange;
+  border-right: solid 2px lightblue;
+  margin: auto;
 }
 nav li:nth-child(2) {
-    border-right: solid 2px lightblue;
+  border-right: solid 2px lightblue;
 }
 nav li:last-child {
-    border-right: solid 2px lightblue;
+  border-right: solid 2px lightblue;
+}
+@media screen and (max-width: 600px) {
+  main {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "h "
+      "n "
+      "ar "
+      "as"
+      "f ";
+  }
+  nav ul {
+    
+    grid-template-columns: 1fr   ;
+}
 }
